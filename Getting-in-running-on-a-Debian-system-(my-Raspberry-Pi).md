@@ -21,7 +21,7 @@ $ sudo apt-get install sqlite
 $ sudo apt-get install phantomjs
 ```
 
-Okay, now I need to install Apache Solr, which needs Java. Apt lists three libraries for solr: solr-common, and then one has to pick one of `solr-tomcat` or `solr-jetty`. This is going to be a nightmare.
+Okay, now I need to install Apache Solr, which needs Java. Apt lists three libraries for solr: `solr-common`, and then one has to pick one of `solr-tomcat` or `solr-jetty`. This is going to be a nightmare.
 
 
 
