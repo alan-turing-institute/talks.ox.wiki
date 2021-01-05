@@ -8,4 +8,8 @@ We aim to try to repurpose this code for the Turing.
 
 - [Notes on the architecture](Notes-on-the-architecture)
 
+## Notes from Ed Chalstrey
+
+- [What happens if I attempt OSX setup]
+
 
