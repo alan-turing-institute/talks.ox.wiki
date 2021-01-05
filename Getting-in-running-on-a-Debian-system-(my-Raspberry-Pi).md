@@ -13,6 +13,7 @@ $ git clone https://github.com/alan-turing-institute/talks.ox.git
 ```sh
 $ python --version
 Python 2.7.16
+```
 
 ```sh
 $ sudo apt-get install virtualenv
