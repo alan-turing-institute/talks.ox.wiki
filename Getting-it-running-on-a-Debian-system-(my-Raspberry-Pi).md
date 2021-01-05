@@ -25,6 +25,14 @@ Okay, now I need to install Apache Solr, which needs Java. Apt lists three libra
 
 **OMITTED** Installing solr
 
+Okay, now I need to pip install the requirements.txt, but my system doesn't have pip, and the pip docs seem to advise against `get-pip.py`, instead recommending `virtualenv`. Okay, let's try that.
+
+```sh
+$ cd talks.ox
+$ virtualenv .
+$ source bin/active
+```
+
 
 
 
