@@ -18,10 +18,11 @@ pysolr==3.2.0                 Interface to Apache Solr (an enterprise search too
 django-haystack ............. Modular search for Django 
 django-bootstrap-form==3.4    Bootstrap integration
 psycopg2 .................... Postgres adapter
-raven==6.10.0                 
+raven==6.10.0                 Interface to Sentry (performance monitoring)
 git+https://github.com/birniefoxford/oxford-django-shibboleth.git@patch-1#egg=django-shibboleth
-python-ldap
-django-reversion==2.0.13
-textile==2.2.1
-django-cors-headers==2.5.0
+............................. Django interface to Shibboleth
+python-ldap                   LDAP server access
+django-reversion==2.0.13 .... "version control for model instances"
+textile==2.2.1                Textile markup language
+django-cors-headers==2.5.0 .. Handle HTTP headers for Cross-Origin Resource Sharing
 ```
