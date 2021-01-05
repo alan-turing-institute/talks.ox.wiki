@@ -33,6 +33,16 @@ $ virtualenv -p python3 .
 $ source bin/activate
 ```
 
+Nope:
+
+```sh
+pip install -r requirements.txt
+Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
+Collecting django-shibboleth
+  Cloning https://github.com/birniefoxford/oxford-django-shibboleth.git (to revision patch-1) to /tmp/pip-install-lh4k5l1y/django-shibboleth_d06b4b128d7c4102b5a1ef70d47d94df
+  WARNING: Generating metadata for package django-shibboleth produced metadata for project name oxford-django-shibboleth. Fix your #egg=django-shibboleth fragments.
+ERROR: Requested oxford-django-shibboleth from git+https://github.com/birniefoxford/oxford-django-shibboleth.git@patch-1#egg=django-shibboleth (from -r requirements.txt (line 15)) has different name in metadata: 'oxford-django-shibboleth'
+```
 
 
 
