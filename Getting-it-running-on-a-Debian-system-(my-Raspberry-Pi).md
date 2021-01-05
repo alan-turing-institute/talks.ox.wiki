@@ -25,12 +25,12 @@ Okay, now I need to install Apache Solr, which needs Java. Apt lists three libra
 
 **OMITTED** Installing solr
 
-Okay, now I need to pip install the requirements.txt, but my system doesn't have pip, and the pip docs seem to advise against `get-pip.py`, instead recommending `virtualenv`. Okay, let's try that.
+Okay, now I need to pip install the requirements.txt, but my system doesn't have pip, and the pip docs seem to advise against `get-pip.py`, instead recommending `virtualenv`. A further problem is that pip for Python 2 denies the existence of version 2.2.14 of Django as required by the requirements file. So I will also try Python 3.
 
 ```sh
 $ cd talks.ox
-$ virtualenv .
-$ source bin/active
+$ virtualenv -p python3 .
+$ source bin/activate
 ```
 
 
