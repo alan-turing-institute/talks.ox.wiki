@@ -10,6 +10,6 @@ We aim to try to repurpose this code for the Turing.
 
 ## Notes from Ed Chalstrey
 
-- [What happens if I attempt OSX setup]
+- [What happens if I attempt OSX setup](What-happens-if-I-try-the-OSX-instructions-from-the-README)
 
 
