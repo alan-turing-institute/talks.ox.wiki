@@ -6,6 +6,6 @@ We aim to try to repurpose this code for the Turing.
 
 - [What happens if I just follow the instructions to run it on my Raspberry Pi?](Getting-in-running-on-a-Debian-system-(my-Raspberry-Pi))
 
-- [Notes on the architecture]()
+- [Notes on the architecture](Notes-on-the-architecture)
 
 
