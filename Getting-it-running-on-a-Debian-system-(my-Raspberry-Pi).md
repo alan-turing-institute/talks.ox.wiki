@@ -8,6 +8,7 @@ $ sudo apt-get install git
 
 ```sh
 $ git clone https://github.com/alan-turing-institute/talks.ox.git
+$ git checkout -b patch-turing 
 ```
 
 ```sh
@@ -33,15 +34,17 @@ $ virtualenv -p python3 .
 $ source bin/activate
 ```
 
-Nope:
+Now we're supposed to pip install the requirements, but that fails on the installation of `oxford-django-shibboleth`. The problem seems to be that it's installing a patched version and there is some metadata conflict. I've replaced the line
+```
+git+https://github.com/birniefoxford/oxford-django-shibboleth.git@patch-1#egg=django-shibboleth
+```
+in `requirements.txt` with the line
+```
+git+https://github.com/ox-it/oxford-django-shibboleth.git#egg=oxford-django-shibboleth
+```
 
 ```sh
-pip install -r requirements.txt
-Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
-Collecting django-shibboleth
-  Cloning https://github.com/birniefoxford/oxford-django-shibboleth.git (to revision patch-1) to /tmp/pip-install-lh4k5l1y/django-shibboleth_d06b4b128d7c4102b5a1ef70d47d94df
-  WARNING: Generating metadata for package django-shibboleth produced metadata for project name oxford-django-shibboleth. Fix your #egg=django-shibboleth fragments.
-ERROR: Requested oxford-django-shibboleth from git+https://github.com/birniefoxford/oxford-django-shibboleth.git@patch-1#egg=django-shibboleth (from -r requirements.txt (line 15)) has different name in metadata: 'oxford-django-shibboleth'
+$ pip install -r requirements.txt
 ```
 
 
