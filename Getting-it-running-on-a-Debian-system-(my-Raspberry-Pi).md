@@ -68,6 +68,11 @@ Collecting robotframework==2.8.6
 ERROR: Command errored out with exit status 1: python setup.py egg_info Check the logs for full command output.
 ```
 
+## Conclusion
+
+Three times is enemy action, so that's it for me, I think.
+
+
 
 
 
